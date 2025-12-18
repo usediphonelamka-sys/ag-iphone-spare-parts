@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Ag iPhone Spare Parts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+<header class="top">
+  <h2>Ag iPhone Spare Parts</h2>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<section class="card">
+  <h3>📊 Income</h3>
+  <div class="stats">
+    <div id="today">₹0<br><small>Today</small></div>
+    <div id="month">₹0<br><small>Month</small></div>
+    <div id="year">₹0<br><small>Year</small></div>
+  </div>
+</section>
+
+<section class="card">
+  <h3>🧾 Today Sold Items</h3>
+
+  <select id="partType"></select>
+  <select id="subType"></select>
+  <select id="model"></select>
+
+  <input type="number" id="soldQty" placeholder="Sold Quantity">
+  <input type="number" id="sellPrice" placeholder="Selling Price (per unit)">
+  <input type="text" id="remarks" placeholder="Remarks">
+
+  <button onclick="saveSale()">Save Sale</button>
+</section>
+
+<section class="card">
+  <h3>🔔 Out of Stock</h3>
+  <ul id="notifications"></ul>
+</section>
+
+<section class="card">
+  <h3>📦 Inventory</h3>
+  <div id="inventory"></div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
